@@ -1,5 +1,5 @@
 export const globalNav = {
-  westernLabel: 'Western site ↗',
+  westernLabel: 'Newspaper ↗',
   brand: 'Vryks',
   practice: 'Copy',
   links: [
