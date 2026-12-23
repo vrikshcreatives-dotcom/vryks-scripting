@@ -52,10 +52,12 @@ export function BgMusic() {
         className="music-toggle lbl"
         hidden={!available}
         aria-pressed={playing}
+        aria-label="Background music"
         onClick={toggle}
         data-cursor={playing ? 'Mute' : 'Play'}
       >
-        {playing ? '♪ Music on' : '♪ Music off'}
+        <span aria-hidden>♪</span>
+        <span className="music-text"> {playing ? 'Music on' : 'Music off'}</span>
       </button>
     </>
   );

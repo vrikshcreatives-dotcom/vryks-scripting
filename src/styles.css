@@ -3547,3 +3547,28 @@ main {
 .music-toggle[hidden] {
   display: none;
 }
+
+/* Phones: a small round note, crossed out while the music is off. */
+@media (max-width: 560px) {
+  .music-toggle {
+    right: 10px;
+    bottom: 10px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    font-size: 1.05rem;
+  }
+  .music-text {
+    display: none;
+  }
+  .music-toggle[aria-pressed='false']::after {
+    content: '';
+    position: absolute;
+    left: 9px;
+    right: 9px;
+    top: 50%;
+    height: 1.5px;
+    background: currentColor;
+    transform: rotate(-45deg);
+  }
+}
