@@ -29,6 +29,8 @@ export const globalFooter = {
   marketingDomain: 'marketing.vryks.com',
   studioLead: 'The whole studio:',
   vryksDomain: 'vryks.com',
+  westernLead: 'The Western edition of this site:',
+  westernDomain: 'copywriting.vryks.com',
   contactEmail: 'copy@vryks.com',
   origin: 'Est. India. Operating globally.',
   legalPrefix: '© VRYKS',

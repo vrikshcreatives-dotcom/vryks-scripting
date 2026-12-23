@@ -65,6 +65,12 @@ export function Footer() {
                 {globalFooter.vryksDomain}
               </a>
             </p>
+            <p className="f-serif foot-meta-copy">
+              {globalFooter.westernLead}{' '}
+              <a href={`https://${globalFooter.westernDomain}`} target="_blank" rel="noreferrer" className="foot-ext">
+                {globalFooter.westernDomain}
+              </a>
+            </p>
           </div>
           <div className="foot-meta-block">
             <span className="lbl foot-meta-kicker">Contact</span>
