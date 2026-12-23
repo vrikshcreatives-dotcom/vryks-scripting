@@ -4,6 +4,7 @@ import { initScroll } from './lib/scroll';
 import { installFog } from './lib/fog';
 import { useScrollReveals } from './lib/useScrollReveals';
 import { RouterProvider, parseLocation, useRouter } from './lib/router';
+import { BgMusic } from './components/BgMusic';
 import { Loader } from './components/Loader';
 import { Cursor, InkFluid, Masthead, Rail, type RailSection } from './components/Chrome';
 import { Footer } from './components/Footer';
@@ -108,6 +109,7 @@ function AppShell() {
       <InkFluid />
       <Cursor />
       <Masthead />
+      <BgMusic />
       <Rail sections={route.page === 'home' ? HOME_SECTIONS : undefined} />
       <div ref={shellRef}>
         <main key={routeKey}>
