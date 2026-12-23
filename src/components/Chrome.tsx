@@ -3,7 +3,7 @@ import { gsap, ScrollTrigger, finePointer, reduced } from '../lib/gsap';
 import { FluidSim, ink } from '../lib/fluid';
 import { scrollToTarget } from '../lib/scroll';
 import { Link, useRouter } from '../lib/router';
-import { globalNav } from '../content';
+import { globalFooter, globalNav } from '../content';
 import { Seal } from './Seal';
 
 /** Full-screen liquid ink layer. Pointer speed stirs it; clicks bloom it. */
@@ -148,6 +148,9 @@ export function Masthead() {
               {item.label}
             </Link>
           ))}
+          <a href={`https://${globalFooter.westernDomain}`} target="_blank" rel="noreferrer" className="mh-link lbl" data-cursor="Open">
+            {globalNav.westernLabel}
+          </a>
         </nav>
 
         <div className="mh-right">
@@ -180,6 +183,10 @@ export function Masthead() {
                   <span className="f-display">{item.label}</span>
                 </Link>
               ))}
+              <a href={`https://${globalFooter.westernDomain}`} target="_blank" rel="noreferrer" className="nav-drawer-link" onClick={() => setMenuOpen(false)}>
+                <span className="lbl">08</span>
+                <span className="f-display">{globalNav.westernLabel}</span>
+              </a>
             </nav>
             <div className="nav-drawer-foot">
               <Link to={globalNav.cta.to} className="btn-pill btn-pill-solid lbl" onClick={() => setMenuOpen(false)}>
